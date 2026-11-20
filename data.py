@@ -46,7 +46,7 @@ except subprocess.CalledProcessError as e:
 
 source_dir = Path(f"{year}")
 source_dir.mkdir(exist_ok=True)
-source_file = source_dir / Path(f"{day}_{year}.py")
+source_file = source_dir / Path(f"{day}_{year}.rs")
 if not source_file.exists():
     source_file.touch()
 
